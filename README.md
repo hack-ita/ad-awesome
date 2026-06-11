@@ -44,6 +44,7 @@
 - [Steve Syfuhs](https://syfuhs.net/)
 - [Trimarc](https://www.hub.trimarcsecurity.com/posts) 
 - [zer1t0](https://zer1t0.gitlab.io/posts/)
+- [Hackita](https://hackita.it)
 
 ## ADCS
 
